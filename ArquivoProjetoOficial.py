@@ -76,6 +76,7 @@ def exibir_planilha(df):
     tabela.configure(yscrollcommand=scrollbar_y.set, xscrollcommand=scrollbar_x.set)
 
     # Define as colunas da tabela com base nas colunas da planilha.
+    tabela["columns"] = list(df.columns)
     tabela["show"] = "headings"
 
     # Para cada coluna do DataFrame, configura cabeçalho e largura.
